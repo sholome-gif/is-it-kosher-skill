@@ -46,3 +46,11 @@ are anonymized; no names, quotes, phone numbers, or addresses).
   wide public redistribution. No license is granted by this pack.
 - This pack does not replace a rabbi. Verdict policy/wording still needs
   named rabbinic sign-off before public launch.
+
+
+## Install in Claude
+1. Go to Releases, download the latest `is-it-kosher.skill`.
+2. In Claude: claude.ai/plugins → Add → Upload plugin → choose the file.
+3. To update: download the new release, then open the skill's ⋯ menu → Upload new version.
+
+Monitored beta — not a substitute for asking your rabbi.
