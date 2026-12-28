@@ -20,14 +20,26 @@ This file alone is not enough. Seal identification and status live in
 `data/` and `references/`; answering from memory or from this summary
 alone causes misses (e.g. a monogram seal read as unknown).
 
-- If `data/agencies-lite.json` and the `references/` files are already
-  loaded in your context / knowledge base, use them and search
-  `data/agencies-lite.json` (symbol, agency, aliases, sealKeys,
-  sealDescriptor) for every seal before giving a verdict.
-- If they are **not** loaded, fetch them first from the raw URLs below,
-  then search them the same way. Do this before answering, not after.
-  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/agencies-lite.json
-  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/non-hechsher-symbols-lite.json
+- If the agency data and the `references/` files are already loaded in
+  your context / knowledge base, search them (symbol/key, agency, name,
+  aliases, sealKeys, sealDescriptor) for every seal before a verdict.
+- If they are **not** loaded, fetch them first, before answering.
+  **Do not fetch `data/agencies-lite.json` whole** — it is ~1.3 MB and
+  browsing tools truncate it to the first entries, so most seals look
+  "not found" when they are in the file. Instead use the shards:
+  1. Fetch the small index:
+     https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/agencies/index.json
+  2. Fetch only the shard file(s) for the first letter of the
+     symbol/letters you transcribed (KVH → k, OU → o, VK / Volove → v,
+     Lamed-K → l). If that letter has several shards, pick by the
+     `keyRange` in the index; fetch a second letter's shard too when
+     the printed name and the symbol start with different letters.
+     Shard URL pattern (replace the file name from the index):
+     https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/agencies/k-1.json
+  3. Search the fetched shard(s) for the seal. A seal is only
+     "not in the data" after its letter shard was actually fetched
+     and searched — a truncated whole-file fetch proves nothing.
+  - Other small files (fetch whole):
   - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/recommended-lists.json
   - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/kofk-pas-yisroel.json
   - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/alcohol-slurpee-list-summaries.json
@@ -40,7 +52,7 @@ alone causes misses (e.g. a monogram seal read as unknown).
 - If you cannot browse/fetch and the files are not loaded, say so
   plainly ("skill data not loaded"), give at most **Check needed**
   (never Recommended), and ask the user to upload
-  `data/agencies-lite.json` (and the references) or install the full
+  the agency shard for that seal's letter (and the references) or install the full
   `.skill` package. Do not fill the gap from memory.
 
 ## Workflow (every photo/description)
@@ -54,8 +66,9 @@ alone causes misses (e.g. a monogram seal read as unknown).
    A lone P/D/M is never an unknown agency. PARVE printed beside a seal
    is not part of the seal and does not make it OU-P.
 3. **Identify** using `references/seal-identification.md`,
-   `references/known-lookalikes.md`, and `data/agencies-lite.json`
-   (search symbol, agency, aliases, sealKeys, sealDescriptor).
+   `references/known-lookalikes.md`, and the agency shard for the
+   seal's letter under `data/agencies/index.json` (search key/symbol,
+   agency, name, aliases, sealKeys, sealDescriptor).
    Exact printed agency name/wording beats letter collisions.
    Hebrew seals are the whole trademark picture — words + shape + layout.
 4. **Status** from `references/sources-and-status.md`. Identification is
@@ -104,6 +117,7 @@ alone causes misses (e.g. a monogram seal read as unknown).
 - `references/known-lookalikes.md` — collisions that cause false greens
 - `references/modifiers-and-products.md` — P/D/M, Passover, alcohol, etc.
 - `references/answer-format.md` — exact answer shape and wording
-- `data/agencies-lite.json` — 1,457 agency rows with status
+- `data/agencies/index.json` + `data/agencies/` shards — 1,457 agency rows with status, split by symbol letter for fetching
+- `data/agencies-lite.json` — same rows in one file (canonical; for installed/uploaded use, not whole-file fetching)
 - `data/non-hechsher-symbols-lite.json` — symbols that are not hechsherim
 - `examples/examples.md` — worked examples incl. Mexican seals
