@@ -1,0 +1,433 @@
+{
+ "meta": {
+  "built": "2026-12-27",
+  "sourceAppVersion": "v249",
+  "count": 1457,
+  "note": "Lite export: addresses/phones removed; community rulings anonymized, no names/quotes/attribution; local seal-image paths removed. Statuses can change — recheck source. Absence from cRc does not prove substandard."
+ },
+ "count": 1457,
+ "howToUse": "Fetch this index, then fetch only the shard file(s) for the first letter of the symbol/letters read (e.g. KVH->k, OU->o, VK/Volove->v, Lamed-K->l). If a letter has several shards, pick by keyRange. Do not fetch agencies-lite.json whole; it truncates.",
+ "shards": {
+  "a": [
+   {
+    "file": "a-1.json",
+    "count": 30,
+    "bytes": 21288,
+    "keyRange": [
+     "A large Yeshiva Neve Ya'akov",
+     "Atlantic Provinces Kashrut"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "file": "b-1.json",
+    "count": 51,
+    "bytes": 44914,
+    "keyRange": [
+     "B'derech LeMehadrin (בדרך למהדרין)",
+     "Badatz Shomer Hadas"
+    ]
+   },
+   {
+    "file": "b-2.json",
+    "count": 53,
+    "bytes": 43624,
+    "keyRange": [
+     "Badatz Tachlit HaHidur / Shechitat Lubavitch (Bistritzky)",
+     "Beth Din Tzedek of Budapest"
+    ]
+   },
+   {
+    "file": "b-3.json",
+    "count": 22,
+    "bytes": 23875,
+    "keyRange": [
+     "Beth Din Zedek of Eda HaCharedith of Jerusalem",
+     "BVK"
+    ]
+   }
+  ],
+  "c": [
+   {
+    "file": "c-1.json",
+    "count": 71,
+    "bytes": 44610,
+    "keyRange": [
+     "Canadian Kosher Supervision, Inc.",
+     "Chabad House of Western Michigan"
+    ]
+   },
+   {
+    "file": "c-2.json",
+    "count": 79,
+    "bytes": 44696,
+    "keyRange": [
+     "Chabad Iceland",
+     "Chabad of Marrakech"
+    ]
+   },
+   {
+    "file": "c-3.json",
+    "count": 74,
+    "bytes": 44564,
+    "keyRange": [
+     "Chabad of Memphis (Rabbi Levi Klein)",
+     "Chabad-Lubavitch of Nottingham (Rabbi Mendy Lent)"
+    ]
+   },
+   {
+    "file": "c-4.json",
+    "count": 58,
+    "bytes": 44264,
+    "keyRange": [
+     "Chabad-Lubavitch of Saskatoon",
+     "Congregation Beis Tefilla"
+    ]
+   },
+   {
+    "file": "c-5.json",
+    "count": 24,
+    "bytes": 23250,
+    "keyRange": [
+     "Congregation Beit Yaakov",
+     "Cyprus Kosher"
+    ]
+   }
+  ],
+  "d": [
+   {
+    "file": "d-1.json",
+    "count": 18,
+    "bytes": 14456,
+    "keyRange": [
+     "Da'at Yizhok",
+     "Dvash Kashrus Services / Kosher Services Australia"
+    ]
+   }
+  ],
+  "e": [
+   {
+    "file": "e-1.json",
+    "count": 13,
+    "bytes": 11893,
+    "keyRange": [
+     "EAKC",
+     "EU-K / EuroKosher"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "file": "f-1.json",
+    "count": 8,
+    "bytes": 6539,
+    "keyRange": [
+     "FCJE",
+     "Fresko"
+    ]
+   }
+  ],
+  "g": [
+   {
+    "file": "g-1.json",
+    "count": 12,
+    "bytes": 8178,
+    "keyRange": [
+     "Gateshead Kashrus Authority",
+     "Guitar K"
+    ]
+   }
+  ],
+  "h": [
+   {
+    "file": "h-1.json",
+    "count": 27,
+    "bytes": 19791,
+    "keyRange": [
+     "HaedaHacharedit Hasfaradit",
+     "Hull Board of Shechita"
+    ]
+   }
+  ],
+  "i": [
+   {
+    "file": "i-1.json",
+    "count": 32,
+    "bytes": 22597,
+    "keyRange": [
+     "Iahadut HaTora / Kashrut LeMehadrin",
+     "Its Kosher / It's Kosher Authority"
+    ]
+   }
+  ],
+  "j": [
+   {
+    "file": "j-1.json",
+    "count": 17,
+    "bytes": 11053,
+    "keyRange": [
+     "Jabad Lubavitch Argentina",
+     "JSOR"
+    ]
+   }
+  ],
+  "k": [
+   {
+    "file": "k-1.json",
+    "count": 54,
+    "bytes": 44995,
+    "keyRange": [
+     "K (Rabbi Schlesinger)",
+     "Kehilat Zion"
+    ]
+   },
+   {
+    "file": "k-2.json",
+    "count": 54,
+    "bytes": 44459,
+    "keyRange": [
+     "Kehilath Yakov of Pupa",
+     "Kosher Ecuador"
+    ]
+   },
+   {
+    "file": "k-3.json",
+    "count": 38,
+    "bytes": 29730,
+    "keyRange": [
+     "Kosher Food Council of Northern California",
+     "KVH"
+    ]
+   }
+  ],
+  "l": [
+   {
+    "file": "l-1.json",
+    "count": 18,
+    "bytes": 13780,
+    "keyRange": [
+     "L'mehadrin Kashrut A La Sepharad Laboratory",
+     "LVKC"
+    ]
+   }
+  ],
+  "m": [
+   {
+    "file": "m-1.json",
+    "count": 57,
+    "bytes": 44768,
+    "keyRange": [
+     "M.B. Glatt Of LeMehadrin (מ.ב. גלאט עוף למהדרין)",
+     "MSU Chabad / Chabad at Michigan State University (Rabbi Bentzion Shemtov)"
+    ]
+   }
+  ],
+  "n": [
+   {
+    "file": "n-1.json",
+    "count": 23,
+    "bytes": 16995,
+    "keyRange": [
+     "Nachlat Yitzchak",
+     "NWK North West Kosher"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "file": "o-1.json",
+    "count": 28,
+    "bytes": 24234,
+    "keyRange": [
+     "O-Kaf Kosher",
+     "OVO"
+    ]
+   }
+  ],
+  "other": [
+   {
+    "file": "other-1.json",
+    "count": 3,
+    "bytes": 1833,
+    "keyRange": [
+     "1K",
+     "Знак Кошер России"
+    ]
+   }
+  ],
+  "p": [
+   {
+    "file": "p-1.json",
+    "count": 14,
+    "bytes": 8867,
+    "keyRange": [
+     "Padua Rabbinate",
+     "Pure K"
+    ]
+   }
+  ],
+  "q": [
+   {
+    "file": "q-1.json",
+    "count": 1,
+    "bytes": 594,
+    "keyRange": [
+     "Quality Kosher Supervision",
+     "Quality Kosher Supervision"
+    ]
+   }
+  ],
+  "r": [
+   {
+    "file": "r-1.json",
+    "count": 60,
+    "bytes": 44434,
+    "keyRange": [
+     "R' Avraham Bik",
+     "Rabbanut Hadera Mehadrin"
+    ]
+   },
+   {
+    "file": "r-2.json",
+    "count": 58,
+    "bytes": 44587,
+    "keyRange": [
+     "Rabbanut HaGalil",
+     "Rabbanut Megiddo"
+    ]
+   },
+   {
+    "file": "r-3.json",
+    "count": 59,
+    "bytes": 44563,
+    "keyRange": [
+     "Rabbanut Megillot",
+     "Rabbanut Shomron (Samaria)"
+    ]
+   },
+   {
+    "file": "r-4.json",
+    "count": 59,
+    "bytes": 44834,
+    "keyRange": [
+     "Rabbanut Shomron Mehadrin",
+     "Rabbi Chaim Yaakov Horowitz"
+    ]
+   },
+   {
+    "file": "r-5.json",
+    "count": 58,
+    "bytes": 44875,
+    "keyRange": [
+     "Rabbi Chaim Yitzchok Eizik Landau",
+     "Rabbi Shaul"
+    ]
+   },
+   {
+    "file": "r-6.json",
+    "count": 61,
+    "bytes": 44281,
+    "keyRange": [
+     "Rabbi Shia Hershkowitz (Kehal Ahavas Hashem)",
+     "Rav Yechoua Hadad (Milan)"
+    ]
+   },
+   {
+    "file": "r-7.json",
+    "count": 27,
+    "bytes": 21240,
+    "keyRange": [
+     "Rav Yehouda Berdugo",
+     "Rustichelli Kosher"
+    ]
+   }
+  ],
+  "s": [
+   {
+    "file": "s-1.json",
+    "count": 58,
+    "bytes": 42420,
+    "keyRange": [
+     "S.Y.A. Hakashrut (בד״ץ שיא הכשרות)",
+     "Syracuse Vaad Ha'ir"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "file": "t-1.json",
+    "count": 31,
+    "bytes": 21258,
+    "keyRange": [
+     "Tablet-K",
+     "Tzohar"
+    ]
+   }
+  ],
+  "u": [
+   {
+    "file": "u-1.json",
+    "count": 16,
+    "bytes": 14081,
+    "keyRange": [
+     "U-K",
+     "Uruguay Kosher"
+    ]
+   }
+  ],
+  "v": [
+   {
+    "file": "v-1.json",
+    "count": 55,
+    "bytes": 43213,
+    "keyRange": [
+     "Va'ad Ha'Kashrut (Montreal, Rabbi Yudel Rosenberg)",
+     "Vaad of Lancaster"
+    ]
+   },
+   {
+    "file": "v-2.json",
+    "count": 21,
+    "bytes": 19120,
+    "keyRange": [
+     "Vaad of Northern California/Sunrise Kosher",
+     "VM (Vaad Hakehilloth of Memphis)"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "file": "w-1.json",
+    "count": 8,
+    "bytes": 4416,
+    "keyRange": [
+     "WCRC",
+     "WSKC"
+    ]
+   }
+  ],
+  "y": [
+   {
+    "file": "y-1.json",
+    "count": 5,
+    "bytes": 2875,
+    "keyRange": [
+     "Yeshiva and Kolel Jafetz Jaim",
+     "Yoka Rav"
+    ]
+   }
+  ],
+  "z": [
+   {
+    "file": "z-1.json",
+    "count": 2,
+    "bytes": 1851,
+    "keyRange": [
+     "zicron isral",
+     "ZNT Kosher"
+    ]
+   }
+  ]
+ }
+}
