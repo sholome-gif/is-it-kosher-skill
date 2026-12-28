@@ -19,9 +19,28 @@ else:
         for path in re.findall(r"(?:references|data|examples)/[A-Za-z0-9_./-]+",txt):
             path=path.rstrip(".,;:)`\"'")
             if not (skill/path).exists(): errors.append(f"missing referenced {path}")
-for f in (skill/"data").glob("*"):
+for f in (skill/"data").rglob("*.json"):
     try: json.loads(f.read_text())
     except Exception as e: errors.append(f"bad JSON {f.name}: {e}")
+# Shards must match canonical agencies-lite.json (no drift) and stay fetchable.
+try:
+    canon=json.loads((skill/"data/agencies-lite.json").read_text())["agencies"]
+    idx=json.loads((skill/"data/agencies/index.json").read_text())
+    seen={}
+    for letter,entries in idx["shards"].items():
+        for e in entries:
+            p=skill/"data/agencies"/e["file"]
+            if not p.exists(): errors.append(f"missing shard {e['file']}"); continue
+            if p.stat().st_size>50_000: errors.append(f"shard too big {e['file']}")
+            for row in json.loads(p.read_text())["agencies"]:
+                if row["id"] in seen: errors.append(f"duplicate shard id {row['id']}")
+                seen[row["id"]]=row
+    if len(seen)!=len(canon): errors.append(f"shard rows {len(seen)} != canonical {len(canon)}")
+    for i,a in enumerate(canon):
+        r=seen.get(i)
+        if r and r.get("status")!=a.get("status"): errors.append(f"shard status drift id {i}")
+except Exception as e:
+    errors.append(f"shard check failed: {e} (run scripts/build-shards.py)")
 total=sum(p.stat().st_size for p in skill.rglob("*") if p.is_file())
 if total>=30_000_000: errors.append("skill >=30MB")
 for p in skill.rglob("*"):
