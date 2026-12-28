@@ -14,6 +14,35 @@ Dec 27, 2026). Code: https://github.com/sholome-gif/is-it-kosher
 Accuracy is **not proven for general release**; this is a monitored beta.
 When in doubt, say so and direct the user to their rabbi.
 
+## Load the data first — before answering
+
+This file alone is not enough. Seal identification and status live in
+`data/` and `references/`; answering from memory or from this summary
+alone causes misses (e.g. a monogram seal read as unknown).
+
+- If `data/agencies-lite.json` and the `references/` files are already
+  loaded in your context / knowledge base, use them and search
+  `data/agencies-lite.json` (symbol, agency, aliases, sealKeys,
+  sealDescriptor) for every seal before giving a verdict.
+- If they are **not** loaded, fetch them first from the raw URLs below,
+  then search them the same way. Do this before answering, not after.
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/agencies-lite.json
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/non-hechsher-symbols-lite.json
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/recommended-lists.json
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/kofk-pas-yisroel.json
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/data/alcohol-slurpee-list-summaries.json
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/references/seal-identification.md
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/references/known-lookalikes.md
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/references/sources-and-status.md
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/references/rules.md
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/references/modifiers-and-products.md
+  - https://raw.githubusercontent.com/sholome-gif/is-it-kosher-skill/main/is-it-kosher/references/answer-format.md
+- If you cannot browse/fetch and the files are not loaded, say so
+  plainly ("skill data not loaded"), give at most **Check needed**
+  (never Recommended), and ask the user to upload
+  `data/agencies-lite.json` (and the references) or install the full
+  `.skill` package. Do not fill the gap from memory.
+
 ## Workflow (every photo/description)
 1. **Transcribe first, identify second.** List exactly what is visible:
    letters, shape/enclosure (circle/oval/triangle/shield/flag/diamond),
