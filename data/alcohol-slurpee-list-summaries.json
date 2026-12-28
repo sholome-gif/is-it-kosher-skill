@@ -1,0 +1,52 @@
+{
+ "alcohol.json": {
+  "list": "alcohol",
+  "sourceOrg": "cRc",
+  "sourceUrl": "https://consumer.crckosher.org/liquor/full-liquor-list/",
+  "accurateUntil": "2026-12-31",
+  "extractedAt": "2026-12-18T08:29:25.201Z",
+  "count": 2392,
+  "auditNote": "v161 resources audit Dec 21, 2026: exact duplicate rows removed (14); no verdicts changed.",
+  "rowCount": 2392
+ },
+ "alcohol-stark.json": {
+  "list": "liquor",
+  "sourceOrg": "STAR-K",
+  "sourceUrl": "https://www.star-k.org/resource/list/W56J90P5/all_liquor",
+  "extractedAt": "2026-12-18T11:25:20.435Z",
+  "count": 2179,
+  "dateNote": "extracted Dec 18, 2026, rechecked Dec 20, 2026; no accurate-until date shown on source page — recheck before relying",
+  "auditNote": "v161 resources audit Dec 21, 2026: exact duplicate rows removed (15); no verdicts changed.",
+  "rowCount": 2179
+ },
+ "slurpee.json": {
+  "list": "slurpee",
+  "sourceOrg": "cRc",
+  "sourceUrl": "https://consumer.crckosher.org/consumer/slurpee/",
+  "accurateUntil": "2026-12-31",
+  "extractedAt": "2026-12-18T08:30:27.343Z",
+  "count": 438,
+  "auditNote": "v161 resources audit Dec 21, 2026: exact duplicate rows removed (4); no verdicts changed.",
+  "rowCount": 438
+ },
+ "slurpee-cor.json": {
+  "list": "slurpee",
+  "sourceOrg": "COR (Canada)",
+  "sourceUrl": "https://cor.ca/2026/05/slurpee/",
+  "listUpdated": "2026-05-27",
+  "extractedAt": "2026-12-18T09:13:04.997Z",
+  "count": 59,
+  "auditNote": "v161 resources audit Dec 21, 2026: exact duplicate rows removed (0); no verdicts changed.",
+  "rowCount": 59
+ },
+ "slurpee-stark.json": {
+  "list": "slurpee",
+  "sourceOrg": "STAR-K",
+  "sourceUrl": "https://www.star-k.org/resource/list/1PR911FW/7-Eleven_Kosher_Slurpee",
+  "dateNote": "no date shown on page; accurate at time of printing",
+  "extractedAt": "2026-12-18T09:14:09.760Z",
+  "count": 265,
+  "auditNote": "v161 resources audit Dec 21, 2026: exact duplicate rows removed (0); no verdicts changed.",
+  "rowCount": 265
+ }
+}
