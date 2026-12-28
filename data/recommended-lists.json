@@ -1,0 +1,137 @@
+[
+ {
+  "organization": "AKO (Association of Kashrus Organizations)",
+  "listName": "AKO Members",
+  "url": "https://www.akokosher.org/members",
+  "scope/notes": "Umbrella association membership list; membership is not itself an endorsement/recommendation, but widely used as reliability signal. 111 members listed.",
+  "agencyCount": 111,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; list edition/retrieval date was not recorded in this file — do not treat as current without rechecking the source."
+ },
+ {
+  "organization": "Va'ad HaRabanim of Greater Seattle",
+  "listName": "Recommended Kosher Symbols / List of Va'ad Approved Kosher Symbols",
+  "url": "https://seattlevaad.org/kosher-symbols/",
+  "scope/notes": "Commonly encountered, broadly reliable symbols; US/Canada/Australia sections.",
+  "agencyCount": 27,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; list edition/retrieval date was not recorded in this file — do not treat as current without rechecking the source."
+ },
+ {
+  "organization": "Dallas Kosher (Vaad Hakashrus of Dallas)",
+  "listName": "Acceptable Kosher Agencies / Reliable Kashrus Certifications",
+  "url": "https://www.dallaskosher.org/acceptable-kosher-agencies",
+  "scope/notes": "Announced in DK Passover newsletter 2025; online symbol list, send photo if not listed.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; page shows no date, partial list subject to change — absence does not mean unreliable."
+ },
+ {
+  "organization": "Vaad Hakashruth of Kansas City",
+  "listName": "Recommended Kosher Symbols 2018",
+  "url": "",
+  "scope/notes": "2018 card; products bearing listed symbols may be used without further inquiry.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "2018 edition. Former source PDF link no longer resolves (checked Dec 21, 2026) — historical/dated source only, pending a decision on this list."
+ },
+ {
+  "organization": "JSOR (Jersey Shore Orthodox Rabbinate) with SY Alerts",
+  "listName": "Kashrut Symbols card (Apr 2025 / Jan 2026)",
+  "url": "https://www.instagram.com/p/DTk5cIsjq2Q/",
+  "scope/notes": "Image card ~70-90 symbols; Sephardic community standard; not text-extractable.",
+  "agencyCount": 80,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Symbol card Apr 2025 / Jan 2026 (image-only); link checked Dec 21, 2026."
+ },
+ {
+  "organization": "Chief Rabbinate of Israel, Food Products Import Department (via Kosharot English page)",
+  "listName": "Recognized organizations and rabbis for imported food",
+  "url": "https://matchilim.kosharot.co.il/kosher-symbols.html",
+  "scope/notes": "Updated Elul 5786 (Aug 2026); organizations + local rabbis (own-country only); baseline recognition, not mehadrin recommendation. Official PDFs on gov.il linked from page.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Updated Elul 5786 / Aug 2026; link checked Dec 21, 2026. Import scope only, restrictions apply."
+ },
+ {
+  "organization": "KLBD (London Beth Din Kashrut Division)",
+  "listName": "Is It Kosher / Really Jewish Food Guide product list",
+  "url": "https://kosher.org.uk/assets/uploads/2025/11/2025-November-Update.pdf",
+  "scope/notes": "Product-level approved list incl. products certified by other rabbinates (S), not an agency list per se; isitkosher.uk search.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "November 2025 update PDF; link checked Dec 21, 2026. Product-level list, UK scope."
+ },
+ {
+  "organization": "Kashrus Magazine",
+  "listName": "Kosher Supervision Guide",
+  "url": "",
+  "scope/notes": "Bi-annual guide, 1,427 agencies in 2019, 1,493 with 2021 supplement; includes recommended and non-recommended; print/paid.",
+  "agencyCount": 1493,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Print/paid guide: last full edition 2019, supplement 2021 — identification only, not a recommended list. No source URL recorded (previous entry pointed to a general encyclopedia page, not the guide)."
+ },
+ {
+  "organization": "KosherQuest (Rabbi Eliezer Eidlitz)",
+  "listName": "Recommended / Reliable Kosher Symbols",
+  "url": "https://kosherquest.org/kosher-symbols/",
+  "scope/notes": "Symbol gallery/directory; older recommended-symbols page archived 2004.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; list edition/retrieval date was not recorded in this file — do not treat as current without rechecking the source."
+ },
+ {
+  "organization": "Kashrut.com",
+  "listName": "Kashrus Agencies directory",
+  "url": "https://www.kashrut.com/agencies/",
+  "scope/notes": "Informational directory; inclusion explicitly not endorsement.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; list edition/retrieval date was not recorded in this file — do not treat as current without rechecking the source."
+ },
+ {
+  "organization": "Scroll K / Vaad Hakashrus of Denver",
+  "listName": "Recommended Symbols",
+  "url": "https://www.koshermarks.com/recommended-lists/",
+  "scope/notes": "Linked from Kosher Marks index of recommended lists (cRc, Scroll K, Kosher Quest, ORB, Seattle).",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; list edition/retrieval date was not recorded in this file — do not treat as current without rechecking the source."
+ },
+ {
+  "organization": "ORB (Orthodox Rabbinical Board of Broward & Palm Beach)",
+  "listName": "Recommended Kosher Symbol list (PDF)",
+  "url": "https://www.koshermarks.com/recommended-lists/",
+  "scope/notes": "Linked from Kosher Marks index.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; list edition/retrieval date was not recorded in this file — do not treat as current without rechecking the source."
+ },
+ {
+  "organization": "Rabbinical Association of Australasia",
+  "listName": "Kashrus agencies links (AKO members or approved by AKO member)",
+  "url": "https://www.rabbinate.au/links",
+  "scope/notes": "Australia/NZ agencies: Adass, Chabad Kashrus Victoria, Community Kashrut NSW, KAWA, KA NSW, Kosher Australia, Kosher Kiwi; RAA does not necessarily endorse.",
+  "agencyCount": 7,
+  "linkChecked": "2026-12-21",
+  "dateNote": "Link checked Dec 21, 2026; list edition/retrieval date was not recorded in this file — do not treat as current without rechecking the source."
+ },
+ {
+  "organization": "OU / OK / Star-K / Kof-K",
+  "listName": "(none found)",
+  "url": "",
+  "scope/notes": "Big agencies do not publish lists of acceptable external hechshers; they publish own product lists / no-hechsher-needed lists.",
+  "agencyCount": 0,
+  "linkChecked": "2026-12-21",
+  "dateNote": "No external acceptable-agency list found for these agencies (checked Dec 21, 2026); no source URL — do not treat any third-party page as their list."
+ },
+ {
+  "organization": "COR Toronto / MK Montreal",
+  "listName": "(no external acceptable-agency list found)",
+  "url": "",
+  "scope/notes": "Publish own establishment/product lists and no-certification-needed lists; no cRc-style agency list found.",
+  "agencyCount": null,
+  "linkChecked": "2026-12-21",
+  "dateNote": "No external acceptable-agency list found (checked Dec 21, 2026); no source URL — do not treat any third-party directory as their list."
+ }
+]
